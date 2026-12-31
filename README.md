@@ -1,1 +1,1 @@
-# mlops-exp1
+# MLOps Lab 2 - right branch
